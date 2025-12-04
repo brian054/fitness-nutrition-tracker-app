@@ -34,7 +34,7 @@ export default function WeightLogScreen() {
         placeholderTextColor="#aaa"
         keyboardType="numeric"
         returnKeyType="done"
-        onSubmitEditing={addWeightLog} // enter key submits!
+        onSubmitEditing={addWeightLog}
       />
 
       <Button title="Log Weight" onPress={addWeightLog} />
